@@ -95,51 +95,31 @@ while running:
     alien4_rect.y += 8
     alien5_rect.y += 9
     alien6_rect.y += 10
-    alien7_rect.y += 11
-    alien8_rect.y += 12
-    alien9_rect.y += 13
-    alien10_rect.y += 14
 
     if alien1_rect.y > 500:
-        x = random.randrange(0, 500 , 10)
+        ax = random.randrange(0, 500 , 10)
         alien1_rect.y = 0
-        alien1_rect.x = x
+        alien1_rect.x = ax
     if alien2_rect.y > 500:
-        x = random.randrange(0, 500 , 10)
+        ax = random.randrange(0, 500 , 10)
         alien2_rect.y = 0
-        alien2_rect.x = x
+        alien2_rect.x = ax
     if alien3_rect.y > 500:
-        x = random.randrange(0, 500 , 10)
+        ax = random.randrange(0, 500 , 10)
         alien3_rect.y = 0
-        alien3_rect.x = x
+        alien3_rect.x = ax
     if alien4_rect.y > 500:
-        x = random.randrange(0, 500 , 10)
+        ax = random.randrange(0, 500 , 10)
         alien4_rect.y = 0
-        alien4_rect.x = x
+        alien4_rect.x = ax
     if alien5_rect.y > 500:
-        x = random.randrange(0, 500 , 10)
+        ax = random.randrange(0, 500 , 10)
         alien5_rect.y = 0
-        alien5_rect.x = x
+        alien5_rect.x = ax
     if alien6_rect.y > 500:
-        x = random.randrange(0, 500 , 10)
+        ax = random.randrange(0, 500 , 10)
         alien6_rect.y = 0
-        alien6_rect.x = x
-    if alien7_rect.y > 500:
-        x = random.randrange(0, 500 , 10)
-        alien7_rect.y = 0
-        alien7_rect.x = x
-    if alien8_rect.y > 500:
-        x = random.randrange(0, 500 , 10)
-        alien8_rect.y = 0
-        alien8_rect.x = x
-    if alien9_rect.y > 500:
-        x = random.randrange(0, 500 , 10)
-        alien9_rect.y = 0
-        alien9_rect.x = x
-    if alien10_rect.y > 500:
-        x = random.randrange(0, 500 , 10)
-        alien10_rect.y = 0
-        alien10_rect.x = x
+        alien6_rect.x = ax
 
     keys = pygame.key.get_pressed()
     if keys[pygame.K_LEFT]:
@@ -162,9 +142,5 @@ while running:
     screen.blit(alien4, alien4_rect)
     screen.blit(alien5, alien5_rect)
     screen.blit(alien6, alien6_rect)
-    screen.blit(alien7, alien7_rect)
-    screen.blit(alien8, alien8_rect)
-    screen.blit(alien9, alien9_rect)
-    screen.blit(alien10, alien10_rect)
     pygame.display.flip()
     clock.tick(20)
